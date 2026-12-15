@@ -1,0 +1,17 @@
+[project]
+name = "agent-harness-lab"
+version = "0.1.0"
+description = "记录并分享 Agent Harness 的学习与实践过程。"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=3.68.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
